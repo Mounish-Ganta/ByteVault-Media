@@ -1,0 +1,18 @@
+# Build files
+**/target/
+*.class
+
+# Eclipse workspace and project settings
+.metadata/
+.settings/
+.classpath
+.project
+
+# Other IDE files
+.idea/
+.vscode/
+
+# Environment and log files
+.env
+.env.*
+*.log
